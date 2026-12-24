@@ -1,0 +1,6 @@
+{
+  "name": "PROJECT VELOCITY",
+  "description": "A 3D WebGL street racing game featuring detailed sports cars, city skyline circuits, drifting physics, AI opponents, career events, garage upgrades, and multitouch landscape controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
